@@ -1,0 +1,5 @@
+[
+  {"name":"BBC World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","topics":["world","politics"]},
+  {"name":"NASA","url":"https://www.nasa.gov/news-release/feed/","topics":["science","space"]},
+  {"name":"The Guardian Environment","url":"https://www.theguardian.com/environment/rss","topics":["environment","climate"]}
+]
