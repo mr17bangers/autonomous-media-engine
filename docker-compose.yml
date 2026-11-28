@@ -1,0 +1,10 @@
+services:
+  engine:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/srv/app/data
+      - ./media:/srv/app/media
